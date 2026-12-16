@@ -5,10 +5,11 @@ description: 各账号视频流水线共用的四道工序（事实核查与来�
 
 # video-common —— 账号无关的公共工序
 
-只收"换个账号做法也不变"的东西。下面五份按需读，每份都短：
+只收"换个账号做法也不变"的东西。下面各项按需读，每份都短：
 
 | 环节 | 文件 | 谁在用 |
 |---|---|---|
+| 洞察作品版本、平台计划与备稿核对 | [desk-delivery.md](references/desk-delivery.md) | 交给洞察的作品 |
 | 事实核查、来源台账、估算标注 | [fact-check.md](references/fact-check.md) | 四条线 |
 | AI 封面 3:4 / 4:3 的比例与验收 | [cover-qa.md](references/cover-qa.md) | 调查长片、AI 讲解片（白板用 Excalidraw 封面、历史九宫格单张 cover.png，不适用） |
 | 多平台发布文案的机制 | [platform-copy.md](references/platform-copy.md) | 调查长片、AI 讲解片；白板只取"标题不承诺正文没答的事"与"只备稿不发布" |
