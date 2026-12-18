@@ -13,6 +13,7 @@ description: 各账号视频流水线共用的四道工序（事实核查与来�
 | 事实核查、来源台账、估算标注 | [fact-check.md](references/fact-check.md) | 四条线 |
 | AI 封面 3:4 / 4:3 的比例与验收 | [cover-qa.md](references/cover-qa.md) | 调查长片、AI 讲解片（白板用 Excalidraw 封面、历史九宫格单张 cover.png，不适用） |
 | 多平台发布文案的机制 | [platform-copy.md](references/platform-copy.md) | 调查长片、AI 讲解片；白板只取"标题不承诺正文没答的事"与"只备稿不发布" |
+| 各平台发布规范与字段速查 | [platform-specs.md](references/platform-specs.md) | 全平台（小红书、视频号、公众号、YouTube、抖音、B站、快手、知乎、微信表情） |
 | 成片机器验收、交付边界 | [delivery-qa.md](references/delivery-qa.md) | 四条线 |
 | 合规自查 | [compliance.md](references/compliance.md) | 四条线 |
 
